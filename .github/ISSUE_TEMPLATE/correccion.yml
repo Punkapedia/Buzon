@@ -1,0 +1,19 @@
+name: Corrección o dato suelto
+description: Corrígenos algo de la wiki o cuéntanos un dato que falte.
+title: "[Dato] "
+labels: ["buzon", "caja-b", "tipo:correccion"]
+body:
+  - type: textarea
+    id: texto
+    attributes:
+      label: ¿Qué quieres contarnos?
+      placeholder: describe la corrección o el dato
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: Fuente
+      placeholder: de dónde lo sabes (opcional pero útil)
+    validations:
+      required: false

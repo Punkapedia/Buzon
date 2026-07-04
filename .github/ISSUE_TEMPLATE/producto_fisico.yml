@@ -1,0 +1,32 @@
+name: Producto físico visto
+description: Has visto un producto físico (miniatura, caja, escenografía) en una tienda o evento.
+title: "[Producto] "
+labels: ["buzon", "caja-b", "tipo:producto"]
+body:
+  - type: input
+    id: que
+    attributes:
+      label: ¿Qué es?
+      placeholder: nombre o descripción del producto
+    validations:
+      required: true
+  - type: input
+    id: donde
+    attributes:
+      label: ¿Dónde lo viste?
+      placeholder: tienda, evento, web
+    validations:
+      required: false
+  - type: input
+    id: foto
+    attributes:
+      label: Foto
+      placeholder: URL a una foto (sin personas, por favor)
+    validations:
+      required: false
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas
+    validations:
+      required: false

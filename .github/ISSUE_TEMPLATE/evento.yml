@@ -1,0 +1,40 @@
+name: Evento visto
+description: Cuéntanos de un evento (torneo, presentación, quedada) del mundillo Punkapocalyptic.
+title: "[Evento] "
+labels: ["buzon", "caja-b", "tipo:evento"]
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre del evento
+      placeholder: p. ej. Freak Wars 2026
+    validations:
+      required: true
+  - type: input
+    id: fecha
+    attributes:
+      label: Fecha
+      placeholder: dd/mm/aaaa (o "ayer", "el mes pasado"…)
+    validations:
+      required: true
+  - type: input
+    id: lugar
+    attributes:
+      label: Lugar
+      placeholder: ciudad, tienda o club
+    validations:
+      required: false
+  - type: input
+    id: enlace
+    attributes:
+      label: Enlace o foto
+      placeholder: URL a un post, cartel o foto
+    validations:
+      required: false
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas
+      placeholder: cualquier detalle que recuerdes
+    validations:
+      required: false
